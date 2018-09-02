@@ -1,0 +1,1 @@
+Ovo je druga wiki sttranica GUI
